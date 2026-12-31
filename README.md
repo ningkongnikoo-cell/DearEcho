@@ -14,6 +14,8 @@
 
 <sub>2026 年 12 月最新版 · 花篮主视觉实机截图</sub>
 
+[**30 秒成品预告 / 30s Preview**](./latest-trailer.mp4) · [最新体验入口](https://dear-echo.app.workbuddy.host/?sharecode=BPPJ3LIUCM)
+
 </div>
 
 ---
@@ -33,21 +35,69 @@
 | **03 · 分支故事** | 通过对话选择、不同剧情路径及回档入口组织互动体验。 |
 | **04 · 轻量交互** | 结合日常聊天、视觉动效与轻度探索，让浏览过程更接近游戏体验。 |
 
-## 03 / 成品预览 · 早期交互版本
+## 03 / 新版实机画廊
 
-<div align="center">
+### 01 · Room as Interface / 房间即目录
 
-<img src="./invitation.jpg" alt="信封邀请入口" width="280">　<img src="./navigation.jpg" alt="早期目录界面" width="280">
+从互动叙事、数据图谱到梦境地图，把栏目入口融入场景。支持日光与夜灯切换。
 
-<sub>2026 年 11 月版本 · 成品界面截帧</sub>
+<table>
+<tr>
+<td align="center"><img src="./room-day.jpg" alt="三维房间日光模式" width="450"><br><sub>日光 / Day</sub></td>
+<td align="center"><img src="./room-night.jpg" alt="三维房间夜灯模式" width="450"><br><sub>夜灯 / Night</sub></td>
+</tr>
+</table>
 
-<img src="./interaction-preview.gif" alt="抽出邀请函、确认签名与进入目录的实际流程" width="360">
+### 02 · Dream World / 梦境漫游
 
-<sub>非核心交互动效（静音循环）；仅展示成品运行效果，不是源素材。</sub>
+<img src="./island-walk.jpg" alt="最新版三维岛屿实际漫游画面" width="900">
 
-</div>
+<sub>三维梦境地图 · 可操控角色 · 场景探索</sub>
 
-## 04 / 创作方向
+### 03 · Glass Garden / 花房庭院
+
+<img src="./garden-overview.jpg" alt="花房庭院种植地图全景" width="900">
+
+以开垦、播种、浇水、成熟、收获串联轻度经营体验。收获花朵可以获得来信邮票。
+
+<img src="./garden-process.gif" alt="实机播种、浇水、成熟、收获步骤截图动图" width="900">
+
+### 04 · Choose a Story / 选择一段相遇
+
+<img src="./game-hub.jpg" alt="游戏主界面成品" width="900">
+
+角色选择、独立故事线与自动存档，让阅读节奏由体验者掌握。
+
+<img src="./story-process.gif" alt="角色切换与存档菜单的实机步骤动图" width="900">
+
+### 05 · Letters / 未寄出的信
+
+邮票连接花房与来信室。完成一次收获后，可以收取来信、查看收藏进度。
+
+<img src="./letters-process.gif" alt="来信室免费邮票抽卡和收藏进度反馈的实机步骤动图" width="900">
+
+<sub>以上动图为当前公开版本的实际操作截图按步骤编排；不展示信件正文、剧情结局或原始工程。</sub>
+
+## 04 / 版本迭代
+
+| 阶段 | 成果变化 |
+| :--- | :--- |
+| **2026.11 · 互动报道原型** | 以访谈与问卷为议题基础，建立邀请函、交互叙事和专题内容。 |
+| **2026.11 下旬 · H5 体验** | 完善角色分支、回看及存档入口、移动端导览。 |
+| **2026.12 · 梦中来信** | 增加三维房间目录、光影切换、可漫游岛屿、花房种植与来信互动。 |
+| **2026.12 末 · 作品展示** | 更新花篮主视觉，公开当前在线体验及成品实机画廊。 |
+
+<details>
+<summary>早期交互界面 · 迭代档案</summary>
+
+<img src="./invitation.jpg" alt="早期信封邀请入口" width="240"> <img src="./navigation.jpg" alt="早期目录界面" width="240">
+
+<img src="./interaction-preview.gif" alt="早期邀请函流程" width="300">
+
+<sub>2026 年 11 月早期界面，仅为迭代记录。</sub>
+</details>
+
+## 05 / 创作方向
 
 - **视觉语言**：柔和的玫瑰粉色调、复古信件意象、精致的界面细节。
 - **交互设计**：移动端优先，兼顾桌面浏览；以可点击界面和空间物件承载信息。
